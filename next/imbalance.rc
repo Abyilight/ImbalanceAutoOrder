@@ -1,0 +1,35 @@
+101 ICON "imbalance.ico"
+#ifndef CATALOG_VIEW
+102 RCDATA "catalog.sha256"
+103 RCDATA "ledger_review.sha256"
+#endif
+
+1 VERSIONINFO
+ FILEVERSION 2,13,4,64
+ PRODUCTVERSION 2,13,4,64
+ FILEFLAGSMASK 0x3fL
+ FILEFLAGS 0x2L
+ FILEOS 0x40004L
+ FILETYPE 0x1L
+BEGIN
+ BLOCK "StringFileInfo"
+ BEGIN
+  BLOCK "040904B0"
+  BEGIN
+#ifdef CATALOG_VIEW
+   VALUE "FileDescription", "Imbalance Preset Catalog 2.13.4-dev R64 (offline)\0"
+   VALUE "OriginalFilename", "ImbalanceCatalog.exe\0"
+#else
+   VALUE "FileDescription", "Imbalance Auto Order Next 2.13.4-dev R64\0"
+   VALUE "OriginalFilename", "ImbalanceNextLive.exe\0"
+#endif
+   VALUE "FileVersion", "2.13.4.64\0"
+   VALUE "ProductName", "Imbalance Auto Order Next\0"
+   VALUE "ProductVersion", "2.13.4-dev R64\0"
+  END
+ END
+ BLOCK "VarFileInfo"
+ BEGIN
+  VALUE "Translation", 0x0409, 1200
+ END
+END

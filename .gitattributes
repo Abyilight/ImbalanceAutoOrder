@@ -1,0 +1,4 @@
+# Keep Windows build inputs byte-for-byte, including encoding and line endings.
+* -text
+*.md text eol=lf
+*.ico binary

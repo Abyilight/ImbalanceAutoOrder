@@ -1,0 +1,19 @@
+# Only track source inputs and public documentation. Runtime data stays local.
+*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/locator/
+!/locator/fixtures/
+!/next/
+!*.cpp
+!*.h
+!*.inc
+!*.rc
+!*.ico
+!*.ps1
+!*.cmd
+!/locator/autotrade_config.manifest
+!/locator/ENTRY_STRATEGY.md
+!/locator/README.txt
+!/next/START_HERE.txt
